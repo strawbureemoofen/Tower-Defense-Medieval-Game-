@@ -1,0 +1,7 @@
+# Host-only build output
+prototype/test_defense
+*.o
+# Common generated development files
+node_modules/
+.DS_Store
+Thumbs.db
